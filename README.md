@@ -13,6 +13,9 @@ I am a researcher and academic specializing in theory of risk and uncertainty. C
 
 
 ## 📚 Selected Publications
+-Classical Lottery in Action: Quantifying Risk and Evaluating Uncertainty (with Tsetlin, I., and Wang, F. ), Management Science (advance online publication).
+- Cross-Prudence and Optimal Prevention (with Peter, R., and Zhou, L.). International Economic Review (advance online publication).
+- Ambiguity Overprecision and Optimal Capital Requirements in Continuous Time (with Lin, Q., and Tian, W. ), Journal of Economic Dynamics and Control, 183, 105240.
 - The Demand for a Risky Asset in the presence of a Background Risk, Journal of Economic Theory, 146 (2011), 372-391.
 - When Can Expected Utility Handle First-order Risk Aversion? (with Georges Dionne), Journal of Economic Theory, 154 (2014), 403-422.
 - Correlation aversion and bivariate stochastic dominance with respect to reference functions (with Jianli Wang and Lin Zhou), Insurance: Mathematics and Economics, 118 (2024) 157-174.
